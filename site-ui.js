@@ -2,20 +2,20 @@
 (() => {
   const messages = {
     en: {
-      open: "Open navigation", close: "Close navigation", submit: "Send an Inquiry", sending: "Submitting…",
-      success: "Thank you. Your inquiry has been submitted. If you would like to add drawings, please email them with your name and drawing number.",
+      open: "Open navigation", close: "Close navigation", submit: "Submit RFQ", sending: "Submitting…",
+      success: "Thank you. Your RFQ form has been submitted. Please send drawings by Email or WhatsApp, and we will reply as soon as possible.",
       error: "We could not submit your inquiry. Please try again or contact us by email or WhatsApp.",
       uncertain: "We could not confirm whether your inquiry was received. Please contact us by email or WhatsApp before resubmitting.",
     },
     zh: {
-      open: "打开导航", close: "关闭导航", submit: "发送询价", sending: "正在提交…",
-      success: "您的咨询已提交。如需补充图纸，请通过邮件发送，并注明姓名和图号。",
+      open: "打开导航", close: "关闭导航", submit: "提交 RFQ", sending: "正在提交…",
+      success: "已收到您的 RFQ 表单。请通过 Email 或 WhatsApp 继续发送图纸，我们会尽快回复。",
       error: "咨询提交失败，请重试或通过邮件、WhatsApp 联系我们。",
       uncertain: "暂时无法确认咨询是否已收到。请先通过邮件或 WhatsApp 联系我们，再决定是否重新提交。",
     },
     ja: {
-      open: "ナビゲーションを開く", close: "ナビゲーションを閉じる", submit: "お問い合わせを送信", sending: "送信中…",
-      success: "お問い合わせを送信しました。図面を追加する場合は、お名前と図面番号を添えてメールでお送りください。",
+      open: "ナビゲーションを開く", close: "ナビゲーションを閉じる", submit: "RFQ を送信", sending: "送信中…",
+      success: "RFQ フォームを受け付けました。図面は Email または WhatsApp で続けてお送りください。確認後、早急に返信します。",
       error: "送信できませんでした。再度お試しいただくか、メールまたは WhatsApp でお問い合わせください。",
       uncertain: "お問い合わせの受信を確認できませんでした。再送信の前に、メールまたは WhatsApp でお問い合わせください。",
     },
