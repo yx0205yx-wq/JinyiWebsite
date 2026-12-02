@@ -2039,14 +2039,6 @@ main figure img {
 .whatsapp-icon { display: inline-block; flex: 0 0 18px; width: 18px; height: 18px; }
 .channel-whatsapp span { min-width: 0; }
 @media (max-width: 600px) {
-  .floating-contact a {
-    flex-direction: column;
-    gap: 2px;
-    padding: 6px 4px;
-    min-height: 62px;
-    line-height: 1.2;
-    text-align: center;
-  }
   .site-footer { padding-bottom: 84px; }
 }
 @media (prefers-reduced-motion: reduce) {
