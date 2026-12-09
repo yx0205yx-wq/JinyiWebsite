@@ -1143,6 +1143,17 @@ main figure img {
   aspect-ratio: 4 / 3;
 }
 
+/* 【优化说明】零件实物图使用原始比例，避免裁掉边缘。 */
+.service-hero-image.service-part-photo {
+  aspect-ratio: auto;
+}
+
+.service-part-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .service-detail-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
